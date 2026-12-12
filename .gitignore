@@ -6,8 +6,6 @@ dist/
 build/
 
 # Environment variables — NEVER commit this
-.env
-.env.*
 !.env.example
 
 # Logs
@@ -20,9 +18,9 @@ npm-debug.log*
 Thumbs.db
 
 # Editor
-.vscode/
 .idea/
 
 # TypeScript
 *.tsbuildinfo
 .vercel
+config.bat
