@@ -24,3 +24,5 @@ Thumbs.db
 *.tsbuildinfo
 .vercel
 config.bat
+
+.env
